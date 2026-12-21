@@ -1,59 +1,167 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
 <head>
-  <!--
-    If you are serving your web app in a path other than the root, change the
-    href value below to reflect the base path you are serving from.
-
-    The path provided below has to start and end with a slash "/" in order for
-    it to work correctly.
-
-    For more details:
-    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
-
-    This is a placeholder for base href that will be replaced by the value of
-    the `--base-href` argument provided to `flutter build`.
-  -->
-  <base href="/">
-
-  <meta charset="UTF-8">
-  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-  <meta name="description" content="A new Flutter project.">
-
-  <!-- iOS meta tags & icons -->
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black">
-  <meta name="apple-mobile-web-app-title" content="getx_demo_1">
-  <link rel="apple-touch-icon" href="icons/Icon-192.png">
-
-  <!-- Favicon -->
-  <link rel="icon" type="image/png" href="favicon.png"/>
-
-  <title>getx_demo_1</title>
-  <link rel="manifest" href="manifest.json">
-
-  <script>
-    // The value below is injected by flutter build, do not touch.
-    const serviceWorkerVersion = "3689661031";
-  </script>
-  <!-- This script adds the flutter initialization JS code -->
-  <script src="flutter.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aditya Arora · Software Engineer</title>
+<meta name="description" content="Aditya Arora, software engineer in Sydney. I build iOS and Android apps and the backends behind them.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#fbfaf7;--ink:#16181d;--muted:#5b6170;--line:#e7e4dc;--card:#fff;--accent:#ff5a36;--accent2:#1f6feb}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:Inter,system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;font-size:17px}
+  a{color:var(--accent2);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:920px;margin:0 auto;padding:0 24px}
+  nav{position:sticky;top:0;background:rgba(251,250,247,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:5}
+  nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+  nav .logo{font-weight:800;color:var(--ink)}
+  nav .links a{margin-left:22px;color:var(--muted);font-weight:500;font-size:15px}
+  header{padding:88px 0 56px}
+  .hi{font-weight:600;color:var(--accent);margin:0 0 8px}
+  h1{font-size:clamp(36px,6vw,58px);line-height:1.08;margin:0 0 20px;letter-spacing:-.02em}
+  .lead{font-size:20px;color:var(--muted);max-width:680px;margin:0 0 28px}
+  .btns a{display:inline-block;padding:11px 20px;border-radius:999px;font-weight:600;margin:0 10px 10px 0;font-size:15px}
+  .btn-main{background:var(--ink);color:#fff}
+  .btn-ghost{border:1.5px solid var(--ink);color:var(--ink)}
+  .btns a:hover{text-decoration:none;opacity:.88}
+  .stats{display:flex;flex-wrap:wrap;gap:36px;margin-top:40px}
+  .stat b{display:block;font-size:30px;letter-spacing:-.02em}
+  .stat span{color:var(--muted);font-size:14px}
+  section{padding:56px 0;border-top:1px solid var(--line)}
+  h2{font-size:28px;margin:0 0 8px;letter-spacing:-.01em}
+  .sec-sub{color:var(--muted);margin:0 0 32px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px;margin-bottom:22px}
+  .card.feature{border-left:5px solid var(--accent)}
+  .card h3{margin:0 0 4px;font-size:22px}
+  .meta{color:var(--muted);font-size:14px;margin-bottom:14px}
+  .card ul{margin:12px 0 0;padding-left:20px}
+  .card li{margin-bottom:8px}
+  .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+  .tags span{background:#f1eee7;border-radius:999px;padding:4px 12px;font-size:13px;font-weight:500}
+  .card .lnk{margin-top:14px;font-weight:600;font-size:15px}
+  .card .lnk a{margin-right:16px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+  .grid .card{margin:0}
+  .story{background:#16181d;color:#f3f1ec;border:none}
+  .story .meta{color:#a9adb8}
+  .story a{color:#8ab4ff}
+  .timeline .row{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+  .timeline .row:last-child{border:none}
+  .timeline b{display:block}
+  .timeline span{color:var(--muted);font-size:15px}
+  .timeline .when{white-space:nowrap;color:var(--muted);font-size:14px}
+  footer{padding:56px 0 80px;border-top:1px solid var(--line)}
+  footer h2{margin-bottom:12px}
+  @media (max-width:600px){nav .links a{margin-left:14px;font-size:14px}.timeline .row{flex-direction:column;gap:2px}header{padding-top:56px}}
+</style>
 </head>
 <body>
-  <script>
-    window.addEventListener('load', function(ev) {
-      // Download main.dart.js
-      _flutter.loader.loadEntrypoint({
-        serviceWorker: {
-          serviceWorkerVersion: serviceWorkerVersion,
-        },
-        onEntrypointLoaded: function(engineInitializer) {
-          engineInitializer.initializeEngine().then(function(appRunner) {
-            appRunner.runApp();
-          });
-        }
-      });
-    });
-  </script>
+<nav><div class="wrap"><a class="logo" href="#">Aditya Arora</a>
+<div class="links"><a href="#work">Work</a><a href="#stories">Stories</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></div></nav>
+
+<div class="wrap">
+<header>
+  <p class="hi">Hi, I'm Aditya 👋</p>
+  <h1>I build apps people use every day, and the systems behind them.</h1>
+  <p class="lead">Software engineer in Sydney with a Master of Computing from ANU. I've been shipping iOS and Android apps since 2021, and right now I'm a full stack developer at Perkx, where I built and launched the product from scratch.</p>
+  <div class="btns">
+    <a class="btn-main" href="#work">See my work</a>
+    <a class="btn-ghost" href="https://www.linkedin.com/in/arora-aditya-/">LinkedIn</a>
+    <a class="btn-ghost" href="https://github.com/AdiAr11">GitHub</a>
+  </div>
+  <div class="stats">
+    <div class="stat"><b>2,000</b><span>Perkx users</span></div>
+    <div class="stat"><b>12+</b><span>partner brands on Perkx</span></div>
+    <div class="stat"><b>8</b><span>apps I've worked on, live in the stores</span></div>
+    <div class="stat"><b>52k</b><span>views on my top Stack Overflow answer</span></div>
+  </div>
+</header>
+
+<section id="work">
+  <h2>Selected work</h2>
+  <p class="sec-sub">Things I've built and shipped to real users.</p>
+
+  <div class="card feature">
+    <h3>Perkx: a rewards app for iOS and Android</h3>
+    <div class="meta">Full Stack Developer · Jan 2026 to now · Sydney</div>
+    <p>I built and launched Perkx as the sole engineer: the mobile app, the backend, and a web portal partner brands use to run their draws and deals. It now has 2,000 users and 12+ partner brands, and as it grew I helped hire a QA engineer and a developer.</p>
+    <ul>
+      <li><b>Native iOS in Swift:</b> Apple DeviceCheck for referral fraud checks, a StoreKit 2 install check, APNs push and universal links.</li>
+      <li><b>Payments:</b> moved subscriptions from Stripe to in-app purchases with RevenueCat, kept in sync across iOS and Android.</li>
+      <li><b>Backend:</b> Supabase (PostgreSQL with row-level security) and 20+ TypeScript serverless functions, including a prize-draw engine that picks winners and delivers prizes by email and SMS.</li>
+      <li><b>Personalised feed:</b> a recommendation engine in PostgreSQL with pgvector. Gemini sorts new deals into categories and a person approves them.</li>
+      <li><b>Releases:</b> I own App Store and Google Play releases and watch PostHog after each one, so we catch problems before users report them.</li>
+    </ul>
+    <div class="tags"><span>Flutter</span><span>Swift</span><span>Supabase</span><span>PostgreSQL</span><span>TypeScript</span><span>RevenueCat</span><span>Gemini</span><span>PostHog</span></div>
+    <div class="lnk"><a href="https://apps.apple.com/au/app/perkx-discover-draws-deals/id6759769286">App Store →</a><a href="https://play.google.com/store/apps/details?id=com.pay2prosper.perkx.perkx">Google Play →</a></div>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h3>TextEase</h3>
+      <div class="meta">Side project · Android</div>
+      <p>Search your photos by the text inside them. A Reddit user asked if an app like this existed, so I built one with Flutter and Google ML Kit's on-device OCR, then shared it back with them.</p>
+      <div class="lnk"><a href="https://play.google.com/store/apps/details?id=com.aroraaddy.textease">Google Play →</a><a href="https://www.reddit.com/r/androidapps/comments/169lulw/">The Reddit post →</a></div>
+    </div>
+    <div class="card">
+      <h3>Open source</h3>
+      <div class="meta">Merged pull requests</div>
+      <p>Contributions to <b>AppFlowy</b> (79k★), <b>ReVanced Manager</b> (30k★), <b>Syphon</b> (in-app camera capture for an encrypted chat app) and <b>Rattle</b>.</p>
+      <div class="lnk"><a href="https://github.com/AdiAr11">GitHub →</a></div>
+    </div>
+    <div class="card">
+      <h3>Writing on AI tooling</h3>
+      <div class="meta">Research Graph · 11 published articles</div>
+      <p>Including an LLM agent workflow in n8n (OpenAI + Google Calendar) and connecting Claude to the web with a Model Context Protocol (MCP) server.</p>
+      <div class="lnk"><a href="https://hub.researchgraph.org/author/arora-aditya/">Read them →</a></div>
+    </div>
+    <div class="card">
+      <h3>Stack Overflow</h3>
+      <div class="meta">Flutter navigation answers</div>
+      <p>My accepted answer on returning results with go_router has +31 votes and 52k views. More answers on nested navigation and GoRouter.</p>
+      <div class="lnk"><a href="https://stackoverflow.com/a/76053144">Top answer →</a><a href="https://stackoverflow.com/users/16562982/aditya-arora">Profile →</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="stories">
+  <h2>A bug I'm proud of</h2>
+  <p class="sec-sub">I love the problems nobody else has managed to solve.</p>
+  <div class="card story">
+    <h3>Why wouldn't Rattle open on a Mac?</h3>
+    <div class="meta">ANU · Rattle (Flutter desktop app for R) · Sept 2025</div>
+    <p>In my Data Wrangling course at ANU, we used Rattle, an open-source desktop app that runs R behind the scenes. On macOS it worked from the terminal, but double-click it in Finder and it just died silently.</p>
+    <p>The cause turned out to be simple once I found it: apps opened from Finder get a much shorter PATH than your terminal, so Rattle couldn't find R. I changed it to call R by its full path, and it launched every time. The course convenor merged the fix, and I've kept contributing since.</p>
+    <div class="lnk"><a href="https://github.com/gjwgit/rattle/pull/1141">See the pull request →</a></div>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <p class="sec-sub">Startups, a stock-trading app, a streaming platform and health apps.</p>
+  <div class="card timeline">
+    <div class="row"><div><b>Perkx · Full Stack Developer</b><span>Built and launched the rewards app, backend and partner portal.</span></div><div class="when">2026 to now</div></div>
+    <div class="row"><div><b>Research Graph · Software Engineer</b><span>Flask and Neo4j APIs for a knowledge graph of researchers and grants. CI/CD with 95% test coverage.</span></div><div class="when">2025</div></div>
+    <div class="row"><div><b>Cleverize · Flutter Developer</b><span>Stripe billing and subscriptions for an AI customer-service platform.</span></div><div class="when">2024 to 2025</div></div>
+    <div class="row"><div><b>Ventura Securities · Software Developer</b><span>Refer and Earn for a stock-trading app on mobile and web. Fixed 70+ bugs, including long-standing ones.</span></div><div class="when">2023 to 2024</div></div>
+    <div class="row"><div><b>STAGE · Software Developer</b><span>Streaming app featured on Shark Tank India: payments, deep links, video player, and an 11% smaller app.</span></div><div class="when">2022 to 2023</div></div>
+    <div class="row"><div><b>GagaHealth · Mobile Developer Intern</b><span>Published 4 paediatric clinical apps to the App Store and Google Play.</span></div><div class="when">2021 to 2022</div></div>
+    <div class="row"><div><b>ANU · Master of Computing</b><span>GPA 6.29/7, Chancellor's International Scholarship.</span></div><div class="when">2024 to 2025</div></div>
+  </div>
+</section>
+
+<footer id="contact">
+  <h2>Let's talk</h2>
+  <p class="sec-sub">I'm in Sydney with full work rights, and I can start straight away. I'd love to hear from you.</p>
+  <div class="btns">
+    <a class="btn-main" href="mailto:aditya2000arora@gmail.com">Email me</a>
+    <a class="btn-ghost" href="https://www.linkedin.com/in/arora-aditya-/">LinkedIn</a>
+    <a class="btn-ghost" href="https://github.com/AdiAr11">GitHub</a>
+  </div>
+</footer>
+</div>
 </body>
 </html>
