@@ -3,165 +3,204 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Aditya Arora · Software Engineer</title>
-<meta name="description" content="Aditya Arora, software engineer in Sydney. I build iOS and Android apps and the backends behind them.">
+<title>Aditya Arora, software engineer</title>
+<meta name="description" content="Aditya Arora, software engineer in Sydney. I build iOS and Android apps and the systems behind them.">
+<meta property="og:title" content="Aditya Arora, software engineer">
+<meta property="og:description" content="I build mobile apps, and the systems behind them. Try a couple of them on the page.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://adiar11.github.io/">
+<meta property="og:image" content="https://adiar11.github.io/img/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%2310131a'/><path d='M8 24 16 7l8 17h-4.500l-3.500-8-3.500 8z' fill='%238cf3cd'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;800&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-  :root{--bg:#fbfaf7;--ink:#16181d;--muted:#5b6170;--line:#e7e4dc;--card:#fff;--accent:#ff5a36;--accent2:#1f6feb}
-  *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{margin:0;font-family:Inter,system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;font-size:17px}
-  a{color:var(--accent2);text-decoration:none}
-  a:hover{text-decoration:underline}
-  .wrap{max-width:920px;margin:0 auto;padding:0 24px}
-  nav{position:sticky;top:0;background:rgba(251,250,247,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:5}
-  nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
-  nav .logo{font-weight:800;color:var(--ink)}
-  nav .links a{margin-left:22px;color:var(--muted);font-weight:500;font-size:15px}
-  header{padding:88px 0 56px}
-  .hi{font-weight:600;color:var(--accent);margin:0 0 8px}
-  h1{font-size:clamp(36px,6vw,58px);line-height:1.08;margin:0 0 20px;letter-spacing:-.02em}
-  .lead{font-size:20px;color:var(--muted);max-width:680px;margin:0 0 28px}
-  .btns a{display:inline-block;padding:11px 20px;border-radius:999px;font-weight:600;margin:0 10px 10px 0;font-size:15px}
-  .btn-main{background:var(--ink);color:#fff}
-  .btn-ghost{border:1.5px solid var(--ink);color:var(--ink)}
-  .btns a:hover{text-decoration:none;opacity:.88}
-  .stats{display:flex;flex-wrap:wrap;gap:36px;margin-top:40px}
-  .stat b{display:block;font-size:30px;letter-spacing:-.02em}
-  .stat span{color:var(--muted);font-size:14px}
-  section{padding:56px 0;border-top:1px solid var(--line)}
-  h2{font-size:28px;margin:0 0 8px;letter-spacing:-.01em}
-  .sec-sub{color:var(--muted);margin:0 0 32px}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px;margin-bottom:22px}
-  .card.feature{border-left:5px solid var(--accent)}
-  .card h3{margin:0 0 4px;font-size:22px}
-  .meta{color:var(--muted);font-size:14px;margin-bottom:14px}
-  .card ul{margin:12px 0 0;padding-left:20px}
-  .card li{margin-bottom:8px}
-  .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
-  .tags span{background:#f1eee7;border-radius:999px;padding:4px 12px;font-size:13px;font-weight:500}
-  .card .lnk{margin-top:14px;font-weight:600;font-size:15px}
-  .card .lnk a{margin-right:16px}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
-  .grid .card{margin:0}
-  .story{background:#16181d;color:#f3f1ec;border:none}
-  .story .meta{color:#a9adb8}
-  .story a{color:#8ab4ff}
-  .timeline .row{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
-  .timeline .row:last-child{border:none}
-  .timeline b{display:block}
-  .timeline span{color:var(--muted);font-size:15px}
-  .timeline .when{white-space:nowrap;color:var(--muted);font-size:14px}
-  footer{padding:56px 0 80px;border-top:1px solid var(--line)}
-  footer h2{margin-bottom:12px}
-  @media (max-width:600px){nav .links a{margin-left:14px;font-size:14px}.timeline .row{flex-direction:column;gap:2px}header{padding-top:56px}}
+:root{color-scheme:light;--ink:#10131a;--soft:#4a505e;--line:#dfe3e8;--mint:#8cf3cd;--sky:#8fe6f3;--hot:#ff5a36;--link:#0b57c2}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;font-weight:800;line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,5.2vw,64px)}h2{font-size:clamp(30px,3.8vw,46px)}h3{font-size:20px;letter-spacing:-.01em}
+p{margin:0;max-width:62ch}
+a{color:var(--link);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--hot);outline-offset:3px;border-radius:6px}
+.in{max-width:1160px;margin:auto}
+.band{padding:clamp(56px,8vw,104px) max(5vw,20px)}
+nav{position:sticky;top:0;z-index:5;background:var(--mint);padding:0 max(5vw,20px)}
+nav .in{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:60px}
+nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;padding:10px 0}
+nav a:hover{text-decoration:underline}
+nav b a{font:800 18px "Red Hat Display",sans-serif}
+nav .in div{display:flex;gap:clamp(14px,2.4vw,28px)}
+header{background:linear-gradient(175deg,var(--mint),var(--sky));padding:clamp(32px,5vw,72px) max(5vw,20px) 0;overflow:hidden}
+header .in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+header p{font-size:clamp(17px,1.6vw,20px);margin:22px 0 28px;max-width:44ch}
+header .say{padding-bottom:clamp(32px,5vw,72px)}
+.phones{display:flex;gap:16px;align-items:flex-start;max-height:470px}
+.phones img{flex:1 1 0;width:33%;height:auto;border-radius:20px;box-shadow:0 18px 50px #0b4b5440;margin-top:56px}
+.phones img:nth-child(2){margin-top:0}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:12px;font-weight:600;text-decoration:none;margin:0 8px 10px 0;border:2px solid var(--ink);color:var(--ink)}
+.btn.on{background:var(--ink);color:#fff}
+.btn:hover{background:#fff;color:var(--ink)}
+.lead{font-size:clamp(18px,1.7vw,21px);margin-top:18px;color:var(--soft)}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:40px 0;padding:28px 0;border-block:2px solid var(--ink)}
+.nums b{display:block;font:800 clamp(32px,5vw,60px)/1 "Red Hat Display",sans-serif;letter-spacing:-.03em}
+.nums span{color:var(--soft);font-size:15px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px clamp(28px,5vw,72px);margin-bottom:32px}
+.two p{color:var(--soft);margin-top:6px}
+.dark{background:var(--ink);color:#f2f5f7}.dark .lead{color:#b8c0cc}.dark a:not(.btn){color:var(--mint)}
+.find{display:flex;flex-wrap:wrap;gap:10px;margin:34px 0 22px;align-items:center}
+.find input{flex:1 1 260px;max-width:420px;height:52px;border:0;border-radius:12px;padding:0 18px;font:500 17px "Red Hat Text",sans-serif;background:#fff;color:var(--ink)}
+.find button,.pick button{min-height:44px;border-radius:12px;border:2px solid currentColor;background:none;color:inherit;font:600 15px "Red Hat Text",sans-serif;padding:0 16px;cursor:pointer}
+.find button:hover{background:#ffffff1f}
+.wall{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.shot{border-radius:12px;padding:18px;min-height:190px;font-size:16px;line-height:1.5;color:#1b1d22;transition:opacity .25s,transform .25s;white-space:pre-line;overflow-wrap:break-word}
+.shot b{display:block;font:800 22px/1.15 "Red Hat Display",sans-serif;margin-bottom:10px}
+.shot.no{opacity:.2;transform:scale(.96)}
+.shot mark{background:var(--hot);color:#fff;border-radius:3px;padding:0 2px}
+.note{font-size:14px;color:#9aa4b2;margin:16px 0 26px}
+.hot{background:var(--hot);color:var(--ink)}.hot .lead{color:var(--ink)}.hot a{color:var(--ink);font-weight:600}
+.lab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,5vw,64px);margin-top:36px;align-items:start}
+.lab .say p+p{margin-top:14px}
+.box{background:var(--ink);color:#f2f5f7;border-radius:18px;padding:clamp(18px,2.6vw,30px)}
+.pick{border:0;padding:0;margin:0 0 20px}
+.pick legend{font-weight:600;padding:0;margin-bottom:8px}
+.pick button{margin:0 8px 8px 0;border-color:#5b6474}
+.pick button[aria-pressed=true]{background:var(--mint);color:var(--ink);border-color:var(--mint)}
+.path{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:8px 0 20px;padding:0;font:14px ui-monospace,Menlo,monospace}
+.path li{background:#262b36;border-radius:8px;padding:6px 10px}.path li.r{background:var(--mint);color:var(--ink);font-weight:700}
+.out{border-radius:12px;padding:16px 18px;font-weight:600;background:#262b36;border:2px solid #5b6474}
+.out.ok{background:var(--mint);color:var(--ink);border-color:var(--mint)}
+.rows{list-style:none;margin:32px 0 0;padding:0;border-top:2px solid var(--ink)}
+.rows li{display:grid;grid-template-columns:minmax(0,15rem) minmax(0,1fr) auto;gap:6px 28px;padding:18px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.rows span{color:var(--soft)}
+.rows .when{white-space:nowrap;font-size:15px}
+.more{padding-top:0}
+footer{background:linear-gradient(175deg,var(--sky),var(--mint))}
+footer p{margin:16px 0 26px;font-size:19px}
+@media(max-width:860px){header .in,.lab{grid-template-columns:minmax(0,1fr)}header .say{padding-bottom:0}.phones{max-height:none;margin-bottom:28px}.wall{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.two{grid-template-columns:minmax(0,1fr)}.rows li{grid-template-columns:minmax(0,1fr)}.shot{padding:14px;font-size:14px;min-height:150px}.shot b{font-size:18px}.phones{gap:10px}.phones img{border-radius:12px;margin-top:28px}nav .hide{display:none}.nums{gap:14px}.nums span{font-size:14px;display:block;line-height:1.35;margin-top:6px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
-<nav><div class="wrap"><a class="logo" href="#">Aditya Arora</a>
-<div class="links"><a href="#work">Work</a><a href="#stories">Stories</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></div></nav>
+<nav><div class="in"><b><a href="#top">Aditya Arora</a></b><div><a href="#perkx">Perkx</a><a href="#textease">TextEase</a><a href="#bug" class="hide">Best bug</a><a href="#experience" class="hide">Experience</a><a href="#contact">Contact</a></div></div></nav>
 
-<div class="wrap">
-<header>
-  <p class="hi">Hi, I'm Aditya 👋</p>
-  <h1>I build apps people use every day, and the systems behind them.</h1>
-  <p class="lead">Software engineer in Sydney with a Master of Computing from ANU. I've been shipping iOS and Android apps since 2021, and right now I'm a full stack developer at Perkx, where I built and launched the product from scratch.</p>
-  <div class="btns">
-    <a class="btn-main" href="#work">See my work</a>
-    <a class="btn-ghost" href="https://www.linkedin.com/in/arora-aditya-/">LinkedIn</a>
-    <a class="btn-ghost" href="https://github.com/AdiAr11">GitHub</a>
+<header id="top"><div class="in">
+  <div class="say">
+    <h1>I build mobile apps, and the systems behind them.</h1>
+    <p>Hi, I'm Aditya. I'm a software engineer in Sydney with a Master of Computing from ANU, and I've been shipping iOS and Android apps since 2021. Most recently I built and launched Perkx.</p>
+    <a class="btn on" href="#contact">Get in touch</a><a class="btn" href="https://github.com/AdiAr11">GitHub</a><a class="btn" href="https://www.linkedin.com/in/arora-aditya-/">LinkedIn</a>
   </div>
-  <div class="stats">
-    <div class="stat"><b>2,000</b><span>Perkx users</span></div>
-    <div class="stat"><b>12+</b><span>partner brands on Perkx</span></div>
-    <div class="stat"><b>8</b><span>apps I've worked on, live in the stores</span></div>
-    <div class="stat"><b>52k</b><span>views on my top Stack Overflow answer</span></div>
+  <div class="phones">
+    <img src="img/perkx-draw.jpg" width="598" height="1300" alt="Perkx draw screen where a user picks how many entries to use">
+    <img src="img/perkx-home.jpg" width="598" height="1300" alt="Perkx home screen showing draws entered, points and this week's draws">
+    <img src="img/perkx-picks.jpg" width="598" height="1300" alt="Perkx screens with draws and deals picked for the user">
   </div>
-</header>
+</div></header>
 
-<section id="work">
-  <h2>Selected work</h2>
-  <p class="sec-sub">Things I've built and shipped to real users.</p>
-
-  <div class="card feature">
-    <h3>Perkx: a rewards app for iOS and Android</h3>
-    <div class="meta">Full Stack Developer · Jan 2026 to now · Sydney</div>
-    <p>I built and launched Perkx as the sole engineer: the mobile app, the backend, and a web portal partner brands use to run their draws and deals. It now has 2,000 users and 12+ partner brands, and as it grew I helped hire a QA engineer and a developer.</p>
-    <ul>
-      <li><b>Native iOS in Swift:</b> Apple DeviceCheck for referral fraud checks, a StoreKit 2 install check, APNs push and universal links.</li>
-      <li><b>Payments:</b> moved subscriptions from Stripe to in-app purchases with RevenueCat, kept in sync across iOS and Android.</li>
-      <li><b>Backend:</b> Supabase (PostgreSQL with row-level security) and 20+ TypeScript serverless functions, including a prize-draw engine that picks winners and delivers prizes by email and SMS.</li>
-      <li><b>Personalised feed:</b> a recommendation engine in PostgreSQL with pgvector. Gemini sorts new deals into categories and a person approves them.</li>
-      <li><b>Releases:</b> I own App Store and Google Play releases and watch PostHog after each one, so we catch problems before users report them.</li>
-    </ul>
-    <div class="tags"><span>Flutter</span><span>Swift</span><span>Supabase</span><span>PostgreSQL</span><span>TypeScript</span><span>RevenueCat</span><span>Gemini</span><span>PostHog</span></div>
-    <div class="lnk"><a href="https://apps.apple.com/au/app/perkx-discover-draws-deals/id6759769286">App Store →</a><a href="https://play.google.com/store/apps/details?id=com.pay2prosper.perkx.perkx">Google Play →</a></div>
+<main>
+<section class="band" id="perkx"><div class="in">
+  <h2>Perkx, from an empty repo to both app stores</h2>
+  <p class="lead">A rewards app where people enter prize draws and unlock deals. I built and launched it as the sole engineer: the app, the backend, and the web portal brands use to run their draws. As it grew, I helped hire a QA engineer and a developer.</p>
+  <div class="nums"><div><b>2,000</b><span>users</span></div><div><b>12+</b><span>partner brands</span></div><div><b>20+</b><span>serverless functions</span></div></div>
+  <div class="two">
+    <div><h3>Draws that run themselves</h3><p>A prize-draw engine picks the winners and sends prizes by email and SMS. It runs on Supabase, with TypeScript functions and row-level security in PostgreSQL.</p></div>
+    <div><h3>Native iOS where it matters</h3><p>Swift code for Apple DeviceCheck to catch referral fraud, a StoreKit 2 install check, push notifications and universal links.</p></div>
+    <div><h3>A feed that learns what you like</h3><p>Recommendations in PostgreSQL with pgvector. Gemini tags new deals, and a person approves the tags before they go live.</p></div>
+    <div><h3>Payments and releases</h3><p>I moved subscriptions from Stripe to in-app purchases with RevenueCat. I also own the store releases, and watch PostHog after each one.</p></div>
   </div>
+  <a class="btn on" href="https://apps.apple.com/au/app/perkx-discover-draws-deals/id6759769286">App Store</a><a class="btn" href="https://play.google.com/store/apps/details?id=com.pay2prosper.perkx.perkx">Google Play</a>
+</div></section>
 
-  <div class="grid">
-    <div class="card">
-      <h3>TextEase</h3>
-      <div class="meta">Side project · Android</div>
-      <p>Search your photos by the text inside them. A Reddit user asked if an app like this existed, so I built one with Flutter and Google ML Kit's on-device OCR, then shared it back with them.</p>
-      <div class="lnk"><a href="https://play.google.com/store/apps/details?id=com.aroraaddy.textease">Google Play →</a><a href="https://www.reddit.com/r/androidapps/comments/169lulw/">The Reddit post →</a></div>
+<section class="band dark" id="textease"><div class="in">
+  <h2>TextEase finds a photo by the words in it</h2>
+  <p class="lead">Someone on Reddit asked if an app like this existed, so I built one for Android with Flutter and on-device text recognition, then went back and showed them. Try the idea here:</p>
+  <div class="find"><input id="q" type="search" placeholder="Search these photos" aria-label="Search the sample photos" autocomplete="off"><button type="button">wifi</button><button type="button">gate</button><button type="button">total</button><button type="button">sugar</button></div>
+  <div class="wall" id="wall"></div>
+  <p class="note" id="count" aria-live="polite">A small demo with made-up photos.</p>
+  <a href="https://play.google.com/store/apps/details?id=com.aroraaddy.textease">TextEase on Google Play</a> &nbsp; <a href="https://www.reddit.com/r/androidapps/comments/169lulw/">The Reddit post</a>
+</div></section>
+
+<section class="band hot" id="bug"><div class="in">
+  <h2>The app that only opened from the terminal</h2>
+  <p class="lead">This is my favourite bug so far. Try it yourself: change how the app is opened, then how it looks for R.</p>
+  <div class="lab">
+    <div class="say">
+      <p>At ANU we used Rattle, an open source desktop app that runs R behind the scenes. On a Mac it worked fine from the terminal. Double-click it in Finder and it died without a word.</p>
+      <p>Apps opened from Finder get a much shorter list of folders to look in, and R wasn't in any of them. I changed Rattle to call R by its full path, and it opened every time. My course convenor merged the fix, and I've kept contributing since.</p>
+      <p><a href="https://github.com/gjwgit/rattle/pull/1141">See the pull request</a></p>
     </div>
-    <div class="card">
-      <h3>Open source</h3>
-      <div class="meta">Merged pull requests</div>
-      <p>Contributions to <b>AppFlowy</b> (79k★), <b>ReVanced Manager</b> (30k★), <b>Syphon</b> (in-app camera capture for an encrypted chat app) and <b>Rattle</b>.</p>
-      <div class="lnk"><a href="https://github.com/AdiAr11">GitHub →</a></div>
-    </div>
-    <div class="card">
-      <h3>Writing on AI tooling</h3>
-      <div class="meta">Research Graph · 11 published articles</div>
-      <p>Including an LLM agent workflow in n8n (OpenAI + Google Calendar) and connecting Claude to the web with a Model Context Protocol (MCP) server.</p>
-      <div class="lnk"><a href="https://hub.researchgraph.org/author/arora-aditya/">Read them →</a></div>
-    </div>
-    <div class="card">
-      <h3>Stack Overflow</h3>
-      <div class="meta">Flutter navigation answers</div>
-      <p>My accepted answer on returning results with go_router has +31 votes and 52k views. More answers on nested navigation and GoRouter.</p>
-      <div class="lnk"><a href="https://stackoverflow.com/a/76053144">Top answer →</a><a href="https://stackoverflow.com/users/16562982/aditya-arora">Profile →</a></div>
+    <div class="box">
+      <fieldset class="pick" id="how"><legend>Open Rattle from</legend><button type="button" data-v="t" aria-pressed="false">Terminal</button><button type="button" data-v="f" aria-pressed="true">Finder</button></fieldset>
+      <fieldset class="pick" id="call"><legend>Rattle looks for</legend><button type="button" data-v="s" aria-pressed="true">R</button><button type="button" data-v="p" aria-pressed="false">/usr/local/bin/R</button></fieldset>
+      <div>Folders the Mac searches</div>
+      <ul class="path" id="path"></ul>
+      <div class="out" id="out" role="status"></div>
     </div>
   </div>
-</section>
+</div></section>
 
-<section id="stories">
-  <h2>A bug I'm proud of</h2>
-  <p class="sec-sub">I love the problems nobody else has managed to solve.</p>
-  <div class="card story">
-    <h3>Why wouldn't Rattle open on a Mac?</h3>
-    <div class="meta">ANU · Rattle (Flutter desktop app for R) · Sept 2025</div>
-    <p>In my Data Wrangling course at ANU, we used Rattle, an open-source desktop app that runs R behind the scenes. On macOS it worked from the terminal, but double-click it in Finder and it just died silently.</p>
-    <p>The cause turned out to be simple once I found it: apps opened from Finder get a much shorter PATH than your terminal, so Rattle couldn't find R. I changed it to call R by its full path, and it launched every time. The course convenor merged the fix, and I've kept contributing since.</p>
-    <div class="lnk"><a href="https://github.com/gjwgit/rattle/pull/1141">See the pull request →</a></div>
-  </div>
-</section>
+<section class="band"><div class="in">
+  <h2>Code and writing you can read</h2>
+  <ul class="rows">
+    <li><b><a href="https://github.com/AppFlowy-IO/AppFlowy/pull/3558">AppFlowy</a></b><span>Added a short delay to tooltips so they stop getting in the way of clicks.</span><span class="when">80k stars</span></li>
+    <li><b><a href="https://github.com/ReVanced/revanced-manager/pull/1151">ReVanced Manager</a></b><span>One tap to search the web for the right version of an app, using a Kotlin platform channel.</span><span class="when">30k stars</span></li>
+    <li><b><a href="https://github.com/syphon-org/syphon/pull/719">Syphon</a></b><span>Take a photo without leaving the chat, in an encrypted messaging app.</span><span class="when">1k stars</span></li>
+    <li><b><a href="https://stackoverflow.com/a/76053144">Stack Overflow</a></b><span>My top answer, on returning a result with go_router in Flutter.</span><span class="when">52k views</span></li>
+    <li><b><a href="https://hub.researchgraph.org/author/arora-aditya/">Articles on AI tools</a></b><span>Including connecting Claude to the web with an MCP server, and an AI agent workflow in n8n.</span><span class="when">11 articles</span></li>
+  </ul>
+</div></section>
 
-<section id="experience">
-  <h2>Experience</h2>
-  <p class="sec-sub">Startups, a stock-trading app, a streaming platform and health apps.</p>
-  <div class="card timeline">
-    <div class="row"><div><b>Perkx · Full Stack Developer</b><span>Built and launched the rewards app, backend and partner portal.</span></div><div class="when">2026 to now</div></div>
-    <div class="row"><div><b>Research Graph · Software Engineer</b><span>Flask and Neo4j APIs for a knowledge graph of researchers and grants. CI/CD with 95% test coverage.</span></div><div class="when">2025</div></div>
-    <div class="row"><div><b>Cleverize · Flutter Developer</b><span>Stripe billing and subscriptions for an AI customer-service platform.</span></div><div class="when">2024 to 2025</div></div>
-    <div class="row"><div><b>Ventura Securities · Software Developer</b><span>Refer and Earn for a stock-trading app on mobile and web. Fixed 70+ bugs, including long-standing ones.</span></div><div class="when">2023 to 2024</div></div>
-    <div class="row"><div><b>STAGE · Software Developer</b><span>Streaming app featured on Shark Tank India: payments, deep links, video player, and an 11% smaller app.</span></div><div class="when">2022 to 2023</div></div>
-    <div class="row"><div><b>GagaHealth · Mobile Developer Intern</b><span>Published 4 paediatric clinical apps to the App Store and Google Play.</span></div><div class="when">2021 to 2022</div></div>
-    <div class="row"><div><b>ANU · Master of Computing</b><span>GPA 6.29/7, Chancellor's International Scholarship.</span></div><div class="when">2024 to 2025</div></div>
-  </div>
-</section>
+<section class="band more" id="experience"><div class="in">
+  <h2>Where I've worked</h2>
+  <ul class="rows">
+    <li><b>Perkx</b><span>Full Stack Developer. Built and launched the rewards app, backend and partner portal.</span><span class="when">2026 to now</span></li>
+    <li><b>Research Graph</b><span>Software Engineer. Flask and Neo4j APIs for a knowledge graph of researchers and grants, with 95% test coverage in CI.</span><span class="when">2025</span></li>
+    <li><b>Cleverize</b><span>Flutter Developer. Stripe billing and subscriptions for an AI customer service platform.</span><span class="when">2024 to 2025</span></li>
+    <li><b>Ventura Securities</b><span>Software Developer. Refer and Earn for a stock trading app, and 70+ bugs fixed, some of them very old.</span><span class="when">2023 to 2024</span></li>
+    <li><b>STAGE</b><span>Software Developer. Payments, deep links and video player for a streaming app featured on Shark Tank India. Made the app 11% smaller.</span><span class="when">2022 to 2023</span></li>
+    <li><b>GagaHealth</b><span>Mobile Developer Intern. Published 4 paediatric clinical apps to both stores.</span><span class="when">2021 to 2022</span></li>
+    <li><b>Australian National University</b><span>Master of Computing. GPA 6.29/7, Chancellor's International Scholarship.</span><span class="when">2024 to 2025</span></li>
+  </ul>
+</div></section>
+</main>
 
-<footer id="contact">
-  <h2>Let's talk</h2>
-  <p class="sec-sub">I'm in Sydney with full work rights, and I can start straight away. I'd love to hear from you.</p>
-  <div class="btns">
-    <a class="btn-main" href="mailto:aditya2000arora@gmail.com">Email me</a>
-    <a class="btn-ghost" href="https://www.linkedin.com/in/arora-aditya-/">LinkedIn</a>
-    <a class="btn-ghost" href="https://github.com/AdiAr11">GitHub</a>
-  </div>
-</footer>
-</div>
+<footer class="band" id="contact"><div class="in">
+  <h2>Say hello</h2>
+  <p>I'm looking for my next mobile or full stack role. I have full work rights in Australia and can start straight away.</p>
+  <a class="btn on" href="mailto:aditya2000arora@gmail.com">Email me</a><a class="btn" href="https://www.linkedin.com/in/arora-aditya-/">LinkedIn</a><a class="btn" href="https://github.com/AdiAr11">GitHub</a>
+</div></footer>
+
+<script>{
+const $=s=>document.querySelector(s);
+const shots=[
+['#fffdf4','Corner Cafe','2 flat white  10.00\nBanana bread  7.50\nTotal  $17.50\nThanks, see you soon'],
+['#bfe0ff','Boarding pass','SYD to MEL\nGate 34\nSeat 12A\nBoards 6:40 am'],
+['#ffe27a','Guest wifi','Network: Fig Tree House\nPassword: ask Priya\nPlease water the plants'],
+['#ffd1dc','Pancakes','2 cups flour\n1 tbsp sugar\n2 eggs, 1 cup milk\nRest 10 minutes'],
+['#d5f5c8','Parking level P3','Bay 118\nNear the blue lift\nExit gate shuts 11 pm'],
+['#e3d6ff','Live at the Depot','Friday, doors 7 pm\nGeneral admission\nEnter by side gate'],
+['#f4f6f8','Whiteboard','1. Fix login bug\n2. Ship build\n3. Ask Sam about wifi at the venue'],
+['#ffcfa8','Hardware store','Paint, white  42.00\nBrush  8.95\nTotal  $50.95']];
+const wall=$('#wall'),q=$('#q');
+// Wrap matches in <mark> using text nodes, so typed text is never treated as HTML.
+const put=(el,text,term)=>{const low=text.toLowerCase();let i=0,j;while(term&&(j=low.indexOf(term,i))>-1){el.append(text.slice(i,j));const m=document.createElement('mark');m.textContent=text.slice(j,j+term.length);el.append(m);i=j+term.length}el.append(text.slice(i))};
+const draw=()=>{const term=q.value.trim().toLowerCase();let hits=0;wall.replaceChildren(...shots.map(([bg,title,body])=>{const d=document.createElement('div'),b=document.createElement('b');const hit=!term||(title+'\n'+body).toLowerCase().includes(term);hits+=hit;d.className='shot'+(hit?'':' no');d.style.background=bg;put(b,title,term);d.append(b);put(d,body,term);return d}));
+$('#count').textContent=term?`${hits} of ${shots.length} photos match. A small demo with made-up photos.`:'A small demo with made-up photos.'};
+q.addEventListener('input',draw);
+document.querySelectorAll('.find button').forEach(b=>b.addEventListener('click',()=>{q.value=b.textContent;draw()}));
+q.value='gate';draw();
+
+const state={how:'f',call:'s'},sys=['/usr/bin','/bin','/usr/sbin','/sbin'];
+const show=()=>{const dirs=state.how==='t'?['/opt/homebrew/bin','/usr/local/bin',...sys]:sys;
+$('#path').replaceChildren(...dirs.map(d=>{const li=document.createElement('li');li.textContent=d;if(d==='/usr/local/bin'){li.className='r';li.textContent=d+' (R is here)'}return li}));
+const full=state.call==='p',ok=full||state.how==='t',o=$('#out');o.className='out'+(ok?' ok':'');
+o.textContent=full?'Rattle opens. It goes straight to R, so the list no longer matters.':ok?'Rattle opens. It found R in /usr/local/bin.':'Nothing happens. R is in /usr/local/bin, which isn\u2019t on this list.'};
+for(const k of ['how','call'])$('#'+k).addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;state[k]=b.dataset.v;$('#'+k).querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));show()});
+show();
+}</script>
 </body>
 </html>
